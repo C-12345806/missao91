@@ -1,0 +1,83 @@
+        body {
+            background-color: #f5ddf5;
+            font-family: "Times New Roman", serif;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .container {
+            width: 700px;
+            margin: 40px auto;
+        }
+
+        .voltar {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 5px;
+            font-weight: normal;
+        }
+
+        
+        .div {
+            display: block;
+            background-color: #a8468b;
+            margin-top: 20px;
+            padding: 15px 20px;
+            border-radius: 5px;
+            border: 100px solid #000;
+        }
+        .retangulo1 {
+            background-color: #a8468b;
+            margin: 10px;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: 100px solid #000;
+            width: 500px;
+        }
+
+        .retangulo2 {
+            background-color: #a8468b;
+            margin: 10px;
+            padding: 15px 20px;
+            border: 100px solid #000;
+            border-radius: 10px;
+            width: 500px;
+        }
+
+        .retangulo3 {
+            background-color: #a8468b;
+            margin: 20px;
+            padding: 15px 20px;
+            border: 100px solid #000;
+            border-radius: 10px;         
+            width: 500px;
+        }
+
+        .texto {
+            font-size: 18px;
+            color: black;
+            line-height: 1.5;
+        }
+
+        .icones {
+            text-align: right;
+            font-size: 25px;
+            color: #e78ac3;
+        }
+
+        .icones span {
+            margin-left: 15px;
+        }
